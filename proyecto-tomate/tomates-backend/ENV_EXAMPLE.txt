@@ -1,0 +1,22 @@
+# ===========================================
+# CONFIGURACIÓN DE VARIABLES DE ENTORNO
+# ===========================================
+# MONGODB CONFIGURATION
+# ===========================================
+# URI de conexión a MongoDB
+# Ejemplos:
+#   - Local: mongodb://localhost:27017/
+#   - MongoDB Atlas: mongodb+srv://usuario:password@cluster.mongodb.net/
+#   - Azure Cosmos DB: mongodb://usuario:password@host:port/
+MONGODB_URI=mongodb://localhost:27017/
+
+# Nombre de la base de datos
+MONGODB_DB_NAME=tomates_db
+
+# ===========================================
+# SERVER CONFIGURATION
+# ===========================================
+# Puerto en el que se ejecutará el servidor Flask
+# Por defecto: 5000
+# En Azure App Service, el puerto se asigna automáticamente
+PORT=5000

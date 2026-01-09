@@ -1,0 +1,19 @@
+flask>=3.0.0,<4.0.0
+flask-cors>=4.0.0,<5.0.0
+
+# TensorFlow (usa tf.keras, no instalamos keras separado)
+tensorflow==2.15.0
+
+# Imagen / numérico (compatibles con TF 2.15)
+pillow==10.4.0
+numpy==1.26.4
+
+# Mongo / env
+pymongo>=4.5.0,<5.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Servidor WSGI
+gunicorn>=21.0.0,<22.0.0
+
+ultralytics
+opencv-python-headless>=4.8.0,<5.0.0

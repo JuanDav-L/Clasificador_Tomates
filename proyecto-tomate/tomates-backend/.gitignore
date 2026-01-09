@@ -1,0 +1,48 @@
+# Environment variables (NO SUBIR A GIT)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Database files (SQLite - ya no se usa, pero por si acaso)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp_*.jpg
+*.tmp
+tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model files (si son muy grandes, considera usar git LFS)
+# Descomenta estas líneas si los modelos son muy grandes:
+# models/*.h5
+# models/*.pt
+
+# Build files
+build/
+dist/
+*.egg-info/
+

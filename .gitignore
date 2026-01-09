@@ -1,0 +1,88 @@
+# ===========================================
+# ARCHIVOS QUE NO DEBEN SUBIRSE A GITHUB
+# ===========================================
+
+# Entorno virtual (NO subir)
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Python cache y archivos compilados
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Dataset completo (NO subir - es muy pesado)
+dataset/
+*.jpg
+*.jpeg
+*.png
+*.jfif
+*.gif
+*.bmp
+*.tiff
+
+# Modelos entrenados grandes (puedes subir solo el mejor si quieres)
+models/*.h5
+# Descomentar la siguiente línea si quieres subir solo el mejor modelo:
+# !models/modelo_tomates_densenet121.h5
+
+# Metadata de modelos (puedes mantener si es pequeño)
+# models/*_metadata.json
+
+# Logs de entrenamiento (NO subir)
+logs/
+*.log
+*.csv
+
+# Resultados de entrenamiento (opcional - puedes subir si quieres documentar)
+results/
+*.png
+*.jpg
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Scripts temporales
+fix_tensorflow.py
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archivos de configuración personal (si hay)
+.env
+.env.local
+config.local.py
+
+# Backups
+*.bak
+*.backup
+
